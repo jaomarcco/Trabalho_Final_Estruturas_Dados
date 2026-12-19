@@ -2,18 +2,18 @@
 
 **Aviso Importante sobre a Implementação (Ponto Extra):** Informamos que todo o projeto foi desenvolvido cumprindo os requisitos extras propostos. Os três programas não utilizam vetores estáticos, sendo integralmente implementados com **Alocação Dinâmica**, Nós Encadeados, manipulação de ponteiros, `malloc` e `free` (Lista, Pilha e Fila Circular).
 
-### 👥 Integrantes do Grupo
+### Integrantes do Grupo
 * Davi Lopes Amorim
 * Ivan de Brito Cunha Junior
 * João Marcos de Jesus Santos
 * Joel Pereira Costa
 
 **Turma:** Engenharia de Computação  
-🎥 **Vídeo de Apresentação:** [Clique aqui para assistir no YouTube](https://youtu.be/eY7EozCtn1o?si=cA9nnTapaY_suMEA)
+**Vídeo de Apresentação:** [Clique aqui para assistir no YouTube](https://youtu.be/eY7EozCtn1o?si=cA9nnTapaY_suMEA)
 
 ---
 
-## 📂 Temas Escolhidos e Descrição Básica
+## Temas Escolhidos e Descrição Básica
 
 ### 1. Trabalho A: Playlist de Músicas (Lista Simples Encadeada)
 * **Arquivo:** `/Trabalho_A/trabalho_a.c`
@@ -29,7 +29,7 @@
 
 ---
 
-## ⚙️ Instruções de Compilação e Execução
+## Instruções de Compilação e Execução
 Para rodar os programas, certifique-se de ter um compilador C (como o GCC) instalado na sua máquina. Abra o terminal na pasta de cada trabalho e execute os comandos abaixo:
 
 ### 1. Trabalho A: Playlist de Músicas
@@ -50,7 +50,7 @@ gcc trabalho_c.c -o trabalho_c.exe
 .\trabalho_c.exe
 
 ```
-📝 Relatório Simples: Decisões, Escolhas e Dificuldades
+Relatório Simples: Decisões, Escolhas e Dificuldades
 Atendendo aos requisitos do barema, detalhamos abaixo nossas decisões de projeto:
 
 Decisões de Implementação e Usabilidade
